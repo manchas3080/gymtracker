@@ -1,0 +1,9 @@
+{
+  "exercises": [
+    { "id": "ex-001", "name": "Press de banca", "muscleGroup": "Pecho", "createdAt": "2026-07-15T00:00:00.000Z" },
+    { "id": "ex-002", "name": "Sentadilla", "muscleGroup": "Piernas", "createdAt": "2026-07-15T00:00:00.000Z" },
+    { "id": "ex-003", "name": "Peso muerto", "muscleGroup": "Espalda", "createdAt": "2026-07-15T00:00:00.000Z" }
+  ],
+  "routines": [],
+  "workoutSessions": []
+}
